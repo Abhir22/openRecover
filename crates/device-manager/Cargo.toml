@@ -1,0 +1,9 @@
+[package]
+name="device-manager"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+[dependencies]
+openrecover-core={path="../openrecover-core"}
+serde.workspace=true
+

@@ -1,0 +1,17 @@
+[package]
+name="openrecover"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+[dependencies]
+anyhow.workspace=true
+clap.workspace=true
+device-manager={path="../device-manager"}
+media-validation={path="../media-validation"}
+openrecover-core={path="../openrecover-core"}
+recovery-engine={path="../recovery-engine"}
+reporting={path="../reporting"}
+serde_json.workspace=true
+storage-reader={path="../storage-reader"}
+walkdir.workspace=true
+

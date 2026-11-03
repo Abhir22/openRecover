@@ -1,0 +1,10 @@
+[package]
+name="acquisition"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+[dependencies]
+device-manager={path="../device-manager"}
+openrecover-core={path="../openrecover-core"}
+serde.workspace=true
+

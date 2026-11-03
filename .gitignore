@@ -1,0 +1,7 @@
+/target/
+*.log
+/recovered/
+/openrecover-report.json
+/apps/desktop/angular/node_modules/
+/apps/desktop/electron/node_modules/
+
