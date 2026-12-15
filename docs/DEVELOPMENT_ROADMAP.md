@@ -1,15 +1,18 @@
 # Development Roadmap
 
-1. Add fixture generators and end-to-end synthetic disk-image tests with original
-   hashes and measured complete/partial rates.
-2. Parse JPEG entropy safely, all PNG chunk rules, and nested BMFF `moov`/`mdat`,
+1. Extend the implemented deterministic lab with filesystem deletion images,
+   large-image/peak-memory measurements, fragmentation fixtures, and fuzzing.
+2. Continue the implemented JPEG entropy-safe parser with all PNG chunk rules and nested BMFF `moov`/`mdat`,
    fragmented `moof`, HEIF meta/item location/reference boxes.
-3. Add decoder-backed FFmpeg validation and duration extraction.
-4. Implement case SQLite storage, UTC timestamps, structured logs, resumable scans,
-   and a report generated from stored results.
-5. Implement authorized ADB logical media acquisition, then controlled AndroidQF
-   and PhotoRec subprocess adapters with version/log capture.
+3. Install FFmpeg and exercise the implemented timeout-bounded FFprobe validation.
+4. Extend completed scan persistence to case-derived reports, filesystem profiles,
+   extents/fragments, ISO-8601 timestamps, cancellation, and resumable scans.
+5. Implement authorized ADB logical media acquisition, AndroidQF execution, and
+   complete the implemented PhotoRec adapter's hash/validation comparator.
 6. Add E01 through a proven library/tool boundary and read-only removable-media
    imaging.
-7. Only then build the Angular/Electron forensic UI.
+7. Package and interactively smoke-test the implemented Angular/Electron forensic
+   prototype; add cancellation/progress IPC without weakening the allowlist.
+8. Add FAT32/exFAT cluster-chain and subdirectory traversal, then evaluate reliable
+   ext4/F2FS libraries before advertising metadata recovery.
 

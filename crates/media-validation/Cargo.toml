@@ -8,4 +8,6 @@ crc32fast.workspace=true
 openrecover-core={path="../openrecover-core"}
 recovery-engine={path="../recovery-engine"}
 sha2.workspace=true
+serde.workspace=true
+serde_json.workspace=true
 

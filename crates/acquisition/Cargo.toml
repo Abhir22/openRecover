@@ -6,5 +6,10 @@ license.workspace=true
 [dependencies]
 device-manager={path="../device-manager"}
 openrecover-core={path="../openrecover-core"}
+media-validation={path="../media-validation"}
 serde.workspace=true
+serde_json.workspace=true
+
+[dev-dependencies]
+tempfile.workspace=true
 

@@ -6,4 +6,6 @@ license.workspace=true
 [dependencies]
 openrecover-core={path="../openrecover-core"}
 serde.workspace=true
+[dev-dependencies]
+tempfile.workspace=true
 

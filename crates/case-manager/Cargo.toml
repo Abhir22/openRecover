@@ -1,0 +1,16 @@
+[package]
+name = "case-manager"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+acquisition = { path = "../acquisition" }
+openrecover-core = { path = "../openrecover-core" }
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
+

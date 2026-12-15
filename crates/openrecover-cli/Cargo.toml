@@ -5,13 +5,20 @@ edition.workspace=true
 license.workspace=true
 [dependencies]
 anyhow.workspace=true
+acquisition={path="../acquisition"}
+case-manager={path="../case-manager"}
 clap.workspace=true
 device-manager={path="../device-manager"}
+filesystem-analysis={path="../filesystem-analysis"}
 media-validation={path="../media-validation"}
 openrecover-core={path="../openrecover-core"}
+photorec-adapter={path="../photorec-adapter"}
 recovery-engine={path="../recovery-engine"}
+recovery-lab={path="../recovery-lab"}
 reporting={path="../reporting"}
 serde_json.workspace=true
 storage-reader={path="../storage-reader"}
 walkdir.workspace=true
+[dev-dependencies]
+tempfile.workspace=true
 

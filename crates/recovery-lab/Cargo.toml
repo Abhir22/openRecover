@@ -1,0 +1,18 @@
+[package]
+name = "recovery-lab"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+image.workspace = true
+media-validation = { path = "../media-validation" }
+openrecover-core = { path = "../openrecover-core" }
+recovery-engine = { path = "../recovery-engine" }
+serde.workspace = true
+serde_json.workspace = true
+storage-reader = { path = "../storage-reader" }
+
+[dev-dependencies]
+tempfile.workspace = true
+

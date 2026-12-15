@@ -2,6 +2,14 @@
 *.log
 /recovered/
 /openrecover-report.json
-/apps/desktop/angular/node_modules/
-/apps/desktop/electron/node_modules/
+/openrecover.db
+/openrecover.db-shm
+/openrecover.db-wal
+/tests/recovery-lab/fixtures/
+/tests/recovery-lab/disk-images/
+/tests/recovery-lab/expected-results/
+/tests/recovery-lab/benchmark-results/
+/apps/desktop/node_modules/
+/apps/desktop/dist/
+/apps/desktop/release/
 

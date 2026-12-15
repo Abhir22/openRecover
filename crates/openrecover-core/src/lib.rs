@@ -95,6 +95,13 @@ pub struct ValidationResult {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct RecoveredFile {
     pub path: PathBuf,
+    /// Location read during recovery, distinct from the exported copy.
+    #[serde(default)]
+    pub source_path: Option<String>,
+    /// Original file location when directory or trash metadata preserves it.
+    /// Carved signatures do not establish an original filename or folder.
+    #[serde(default)]
+    pub original_path: Option<String>,
     pub source_offset: u64,
     pub length: u64,
     pub media_type: MediaType,
